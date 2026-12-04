@@ -11,16 +11,6 @@ description: "Índice de los 20 formularios de Traspasos de negocio, confidencia
 
 Para operaciones y acuerdos sueltos de empresa: venta y arrendamiento de negocios o industrias, cartera de clientes, cartas de intenciones, acuerdos de confidencialidad (NDA), phantom shares, coworking, contrato estimatorio, requerimientos de pago por morosidad y otras cláusulas de empresa.
 
-## Cómo se usa
-
-Cuéntale a Claude qué documento necesitas y para qué caso. Esta skill busca en la lista de abajo el formulario que mejor encaja (por tipo de documento y por su nombre) y lo abre. Si hay dos o tres que encajan, te los propone para que elijas.
-
-Ejemplos de petición:
-
-- «Acuerdo de confidencialidad (NDA) entre empresas»
-- «Contrato de venta de un negocio en funcionamiento»
-- «Carta de intenciones previa a una compraventa de empresa»
-
 ## Instrucciones para Claude
 
 ### Paso 0: Jurisprudenciator en esta skill (obligatorio)
@@ -46,11 +36,11 @@ Cita solo lo que devuelva Jurisprudenciator (artículo vigente, ECLI o ROJ, dato
 
 ### Cómo elegir
 
-Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-traspasos-y-acuerdos-de-empresa:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md`.
+Busca por tipo de documento y por nombre. Cada formulario es una skill de este plugin (`/formularios-traspasos-y-acuerdos-de-empresa:<skill>`). Si dudas entre dos, elige el que mejor encaje con los hechos y dilo; si la petición es ambigua, propón al usuario los dos o tres formularios que mejor encajan y pregúntale cuál quiere. Las reglas del tema están en `marco.md` y el procedimiento obligatorio de todos los formularios, en `procedimiento.md` (ambos en esta carpeta).
 
 ### Cómo usar el formulario elegido
 
-Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (puede pasar cuando hay muchas skills instaladas), lee directamente su fichero `SKILL.md`: está en la carpeta hermana de esta (`../<skill>/SKILL.md`). Síguelo igual que si la hubieras invocado: el formulario que se rellena está en `../<skill>/assets/formulario.md` y la guía del tema es el `marco.md` de esta carpeta.
+Invoca su skill. Si no aparece en tu lista de skills disponibles, lee directamente `../<skill>/SKILL.md` y síguelo igual: el formulario está en `../<skill>/assets/formulario.md`.
 
 ### Contratos, pactos y cláusulas (18)
 
@@ -74,7 +64,6 @@ Invoca su skill. Si esa skill no aparece en tu lista de skills disponibles (pued
 | MER-0832 | Contrato de venta de un negocio o industria | `contrato-venta-negocio-industria-mer-0832` |
 | MER-0833 | Contrato de venta de una cartera de clientes | `contrato-venta-cartera-clientes-mer-0833` |
 | MER-0834 | Contrato estimatorio de mercancías en consignación | `contrato-estimatorio-mercancias-consignacion-mer-0834` |
-
 ### Comunicaciones, requerimientos y cartas (2)
 
 | Código | Formulario | Skill |
